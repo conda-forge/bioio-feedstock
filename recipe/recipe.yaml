@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: bioio
-  version: 3.7.1
+  version: "4.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/bioio-${{ version }}.tar.gz
-  sha256: a722df38afaee4befe755bdc6b994acaa141a806dbd9dd32909787e5c75e6c37
+  sha256: a6e9489185584391d337a83dc9de35c4c1010d3bb5757d4577e0a5c6c26416f5
 
 build:
   number: 0
